@@ -1,0 +1,10 @@
+project_root/
+├── agent/
+│   └── llm_runner.py       
+├── streaming/
+│   └── spark_processor.py  
+├── safety_guardrail/
+│   └── ood_detector.py     
+├── main.py                 
+├── requirements.txt        <-- Vừa thêm
+└── docker-compose.yml      <-- Vừa thêm
